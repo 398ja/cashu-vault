@@ -45,3 +45,4 @@ docker.env
 /.qodana/
 /.claude/
 /project/
+.specify/
